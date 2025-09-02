@@ -1,0 +1,9 @@
+package Entites;
+
+public class CarMercedes  extends Car{
+
+	public CarMercedes(String name, String color, Integer maxSpeed) {
+		super(name, color, maxSpeed);
+	}
+
+}

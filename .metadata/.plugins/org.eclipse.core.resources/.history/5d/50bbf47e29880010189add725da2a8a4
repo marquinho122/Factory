@@ -1,0 +1,22 @@
+package Entites;
+
+public class Client {
+
+	private String gradeRequest;
+	private boolean hasCompantContract;
+	
+	public Client(String gradeRequest, boolean hasCompantContract) {
+		this.gradeRequest = gradeRequest;
+		this.hasCompantContract = hasCompantContract;
+	}
+
+	public String getGradeRequest() {
+		return gradeRequest;
+	}
+
+	public boolean isHasCompantContract() {
+		return hasCompantContract;
+	}
+
+	
+}

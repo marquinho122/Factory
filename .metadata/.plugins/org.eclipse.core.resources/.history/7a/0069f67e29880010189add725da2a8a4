@@ -1,0 +1,9 @@
+package Entites;
+
+public class CarAudio extends Car {
+
+	public CarAudio(String name, String color, Integer maxSpeed) {
+		super(name, color, maxSpeed);
+	}
+
+}
